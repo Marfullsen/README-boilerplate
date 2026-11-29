@@ -20,7 +20,7 @@ One-line description of what it does.
 
 ## About
 
-<!-- 2-3 sentences: what it is, what problem it solves, who it's for. -->
+`<!-- 2-3 sentences: what it is, what problem it solves, who it's for. -->`
 
 ## Features
 
@@ -37,7 +37,7 @@ One-line description of what it does.
 
 ## Getting Started
 
-<!-- Prerequisites: list required runtimes and versions. -->
+`<!-- Prerequisites: list required runtimes and versions. -->`
 
 ```bash
 git clone https://github.com/USERNAME/REPOSITORY.git
@@ -50,11 +50,11 @@ npm run dev
 
 ## Usage
 
-<!-- Replace with real steps, commands, or a demo GIF. -->
+`<!-- Replace with real steps, commands, or a demo GIF. -->`
 
 ## Tech Stack
 
-<!-- e.g. TypeScript, React, PostgreSQL -->
+`<!-- e.g. TypeScript, React, PostgreSQL -->`
 
 ## Contributing
 
