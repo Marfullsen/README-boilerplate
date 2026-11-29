@@ -1,4 +1,4 @@
-<!--
+```<!--
   README TEMPLATE (full version)
 
   Placeholders to replace everywhere:
@@ -10,6 +10,7 @@
   Delete sections you don't need, and remove them from the Table of Contents too.
   Sections marked (optional) can be dropped for small projects.
 -->
+```
 
 <div align="center">
 
@@ -21,16 +22,19 @@
 
 # Project Name
 
-<!-- One sentence: what it does and why it matters. -->
+```<!-- One sentence: what it does and why it matters. -->```
 A short, clear description of what this project does.
 
 [![Status](https://img.shields.io/badge/Status-In_Development-blue?style=flat-square)](#roadmap)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
+
+```
 <!-- Optional badges:
 [![Build](https://img.shields.io/github/actions/workflow/status/USERNAME/REPOSITORY/ci.yml?style=flat-square)](https://github.com/USERNAME/REPOSITORY/actions)
 [![Release](https://img.shields.io/github/v/release/USERNAME/REPOSITORY?style=flat-square)](https://github.com/USERNAME/REPOSITORY/releases)
 [![Stars](https://img.shields.io/github/stars/USERNAME/REPOSITORY?style=flat-square)](https://github.com/USERNAME/REPOSITORY/stargazers)
 -->
+```
 
 [**Live Demo**](https://USERNAME.github.io/REPOSITORY/) ·
 [**Report a Bug**](https://github.com/USERNAME/REPOSITORY/issues/new) ·
@@ -65,10 +69,12 @@ A short, clear description of what this project does.
 
 ## About
 
+```
 <!--
   2-4 sentences: what the project is, what problem it solves, and who it is for.
   Enough context for someone unfamiliar with it to understand the concept.
 -->
+```
 
 **Project Name** is a [web application / library / tool] that helps [audience] to [main purpose].
 
@@ -80,7 +86,9 @@ Its main objectives are:
 
 ## Features
 
+```
 <!-- Keep each item to one line. Focus on what users get, not on implementation. -->
+```
 
 - **Feature one:** what it does for the user
 - **Feature two:** what it does for the user
@@ -89,7 +97,9 @@ Its main objectives are:
 
 ## Screenshots
 
+```
 <!-- Replace with real images, or a short demo GIF. Keep file sizes small. -->
+```
 
 ### Desktop
 
@@ -103,9 +113,11 @@ Its main objectives are:
   <img src="./docs/img/screenshot-mobile.png" alt="Mobile view of Project Name showing the responsive interface" width="300">
 </div>
 
+```
 <!-- Optional: add a Tablet subsection, or replace all of this with a demo GIF:
 ![Demo](./docs/img/demo.gif)
 -->
+```
 
 ## Getting Started
 
@@ -113,7 +125,9 @@ Follow these steps to run a local copy of the project.
 
 ### Prerequisites
 
+```
 <!-- List required runtimes, tools, and versions. -->
+```
 
 - [Node.js](https://nodejs.org/) 20 or later
 - npm (included with Node.js)
@@ -140,6 +154,7 @@ Follow these steps to run a local copy of the project.
    npm run dev
    ```
 
+```
 <!--
   Other ecosystems, swap in as needed:
     Python:  pip install -r requirements.txt
@@ -147,10 +162,13 @@ Follow these steps to run a local copy of the project.
     Go:      go build ./...
     Docker:  docker compose up
 -->
+```
 
 ### Configuration
 
+```
 <!-- Delete this section if the project needs no configuration. -->
+```
 
 Copy the example environment file and adjust the values:
 
@@ -167,6 +185,7 @@ Never commit real passwords, API keys, or tokens. Keep `.env` in your `.gitignor
 
 ## Usage
 
+```
 <!--
   Replace with real steps, commands, or code, and show expected output.
   Example:
@@ -174,6 +193,7 @@ Never commit real passwords, API keys, or tokens. Keep `.env` in your `.gitignor
     2. Create an account on the sign-up page.
     3. ...
 -->
+```
 
 1. Start the application.
 2. Open it in your browser at `http://localhost:5173`.
@@ -186,7 +206,9 @@ For more detailed guides, see the [documentation](./docs/).
 
 ## Testing
 
+```
 <!-- Delete if the project has no tests. -->
+```
 
 ```bash
 npm test
@@ -200,7 +222,9 @@ npm run lint
 
 ## Project Structure
 
+```
 <!-- (optional) Adjust to match your actual repository. Wrap in <details> if it gets long. -->
+```
 
 ```text
 REPOSITORY/
@@ -226,7 +250,9 @@ REPOSITORY/
 
 ## Roadmap
 
+```
 <!-- (optional) Delete if you don't plan to maintain one. -->
+```
 
 - [x] Initial project structure
 - [x] Core functionality
@@ -238,7 +264,9 @@ See the [open issues](https://github.com/USERNAME/REPOSITORY/issues) for propose
 
 ## FAQ and Troubleshooting
 
+```
 <!-- (optional) Add questions people actually ask. Delete this section until they do. -->
+```
 
 <details>
 <summary>The development server won't start.</summary>
@@ -266,17 +294,23 @@ Contributions, suggestions, and bug reports are welcome.
 
 For major changes, please open an issue first to discuss what you would like to change.
 
+```
 <!-- If you add a longer guide, link it here: see [CONTRIBUTING.md](CONTRIBUTING.md). -->
+```
 
 ## License
 
 Distributed under the [MIT License](LICENSE). See the `LICENSE` file for details.
 
+```
 <!-- Make sure a LICENSE file with the matching text exists in the repository root. -->
+```
 
 ## Support
 
+```
 <!-- (optional) Where should people ask questions? -->
+```
 
 - Questions and ideas: [GitHub Discussions](https://github.com/USERNAME/REPOSITORY/discussions)
 - Bugs: [open an issue](https://github.com/USERNAME/REPOSITORY/issues/new)
