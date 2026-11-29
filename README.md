@@ -1,123 +1,73 @@
-<p align="center">
-  <a href="" rel="noopener">
- <img src="./docs/img/logo.jpg" alt="Project logo"></a>
-</p>
-
 <div align="center">
 
-## Title of the project.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./docs/img/icon-dark.png">
+  <img src="./docs/img/logo.jpg" alt="Project Name logo" height="150">
+</picture>
 
-[![green_badge](https://img.shields.io/badge/badge-success-success.svg)](https://shields.io/)
-[![red_badge](https://img.shields.io/badge/badge-critical-critical.svg)](https://shields.io/)
-[![blue_badge](https://img.shields.io/badge/badge-blue-blue.svg)](https://shields.io/)
-[![blueviolet_badge](https://img.shields.io/badge/badge-blueviolet-blueviolet.svg)](https://shields.io/)
-[![ff69b4_badge](https://img.shields.io/badge/badge-ff69b4-ff69b4.svg)](https://shields.io/)
-[![9cf_badge](https://img.shields.io/badge/badge-9cf-9cf.svg)](https://shields.io/)
-<br/>
-🌐 [Cambiar idioma](./LEEME.md)
+# Project Name
+
+One-line description of what it does.
+
+[![Status](https://img.shields.io/badge/Status-In_Development-blue?style=flat-square)](#)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
+
+[**Live Demo**](https://USERNAME.github.io/REPOSITORY/) · [**Report a Bug**](https://github.com/USERNAME/REPOSITORY/issues) · [**Request a Feature**](https://github.com/USERNAME/REPOSITORY/issues)
+
+<img src="./docs/img/banner.png" alt="Project Name banner" width="100%">
 
 </div>
 
-<p align="center"> 
-  Hello, this is my CUSTOM TEMPLATE for readme.md docs!
-</p>
+## About
 
-## 📝 Table of Contents
+<!-- 2-3 sentences: what it is, what problem it solves, who it's for. -->
 
-- [About](#about)
-- [Getting Started](#getting_started)
-- [Deployment](#deployment)
-- [Usage](#usage)
-- [Technologies used](#built_using)
-- [Authors](#authors)
-- [References](#acknowledgement)
+## Features
 
-## 🧐 About <a name = "about"></a>
+- Feature one
+- Feature two
+- Feature three
 
-I just needed to save a **template** of the **README.me** that I always need urgently.
+## Screenshots
 
-## TODO
+<div align="center">
+  <img src="./docs/img/screenshot-desktop.png" alt="Desktop view of Project Name" width="750">
+  <img src="./docs/img/screenshot-mobile.png" alt="Mobile view of Project Name" width="300">
+</div>
 
-- tRANSlatioN to SpAnIsh (from Chili).
-- aDD mOrE emojis.
-- Accept any PR.
+## Getting Started
 
-## 🏁 Getting Started <a name = "getting_started"></a>
+<!-- Prerequisites: list required runtimes and versions. -->
 
-First steps:
-
-- Create a repo on Github
-- Clone it `git clone https://github.com/YOUR-USERNAME/YOUR-REPO.git`
-  - or do an `git init` 
-  - and then a `git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPO.git`
-- Use `git remote -v` to verify the url of the repo.
-- Add a **readme.md** file.
-- Fill with this template and change it your own.
-- Do a `git add README.md` and then a `git commit -m "docs: README file added."`
-- That's all, good luck!
-
-### Prerequisites
-
-- Python4
-- Java 81
-- Vue5
-- CSS7
-- HTML10
-
-### Installing
-
-Many times I like to use the atlassian convention.
-
-```
-git commit -m "init: boilerplate or first files."
-
-git commit -m "feature: new super component added."
-git commit -m "refactor: code cleaned/optimized."
-git commit -m "hotfix: ups, typo fixed."
-
-git commit -m "docs: some docs, any documentation."
+```bash
+git clone https://github.com/USERNAME/REPOSITORY.git
+cd REPOSITORY
+npm install
+npm run dev
 ```
 
-## 🔧 Running the tests <a name = "tests"></a>
+<!-- If needed: copy .env.example to .env and fill in values. -->
 
-The tests... ehm...
+## Usage
 
-## 🎈 Usage <a name="usage"></a>
+<!-- Replace with real steps, commands, or a demo GIF. -->
 
-copy paste and then
+## Tech Stack
 
-```
-git status
-git add README.md
+<!-- e.g. TypeScript, React, PostgreSQL -->
 
-git status
-git commit -m "docs: SUPER INCREDIBLE DOCUMENTATION ADDED!"
+## Contributing
 
-git status
-git push origin master
-```
+Contributions and bug reports are welcome. Fork the repo, create a branch, and open a pull request. For major changes, please open an issue first.
 
-## 🚀 Deployment <a name = "deployment"></a>
+## License
 
-**Create a 404.html** with same content as **index.html** when going to deployment.
+Distributed under the [MIT License](LICENSE).
 
-## ⛏️ Built Using <a name = "built_using"></a>
+---
 
-- ~~[MongoDB](https://www.mongodb.com/) - Database~~
-- ~~[Express](https://expressjs.com/) - Server Framework~~
-- [Vue.js](https://vuejs.org/) - Web Framework
-- ~~[Node.js](https://nodejs.org/en/) - Server Environment~~
+<div align="center">
 
-## ✍️ Authors <a name = "authors"></a>
+Made by [USERNAME](https://github.com/USERNAME). If this helped you, a ⭐ is appreciated.
 
-- [@kylelobo](https://github.com/kylelobo) - Idea & Initial work
-- [@Marfullsen](https://github.com/Marfullsen) - Adaptation to a custom design.
-
-## 🎉 References <a name = "acknowledgement"></a>
-
-- [Spanish version](./LEEME.md) 🇪🇸
-- [freepik](www.freepik.com) - fREE ImAgEs!
-- [DeepL](https://www.deepl.com/translator) - The best translator EVER!
-- Hat tip to anyone whose code was used
-- Inspiration
-- References
+</div>
